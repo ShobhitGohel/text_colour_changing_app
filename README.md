@@ -1,4 +1,3 @@
-```markdown
 # 🎨 Color Changing Text App  
 
 ## 📘 Overview  
@@ -87,4 +86,3 @@ app/
 ## 🧑‍💻 Author  
 **ShobhU**  
 > A student exploring Android development and Kotlin fundamentals.  
-```
